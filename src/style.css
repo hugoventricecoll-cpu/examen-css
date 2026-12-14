@@ -43,7 +43,7 @@
 
 .tarjeta-producto p {
   margin: 0 8px 4px;
-  font-size: 12px;
+  font-size: 14px;
 }
 
 .tarjeta-producto .precio {
@@ -55,6 +55,6 @@
 
 .tarjeta-producto .descripcion {
   color: #767677;
-  line-height: 1.35;
+  padding-top: 1px;
   margin-bottom: 16px;
 }
